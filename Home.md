@@ -1,1 +1,2 @@
-Welcome to the Earth-Blue wiki!
+Welcome to the Earth-Blue wiki!  
+test  
