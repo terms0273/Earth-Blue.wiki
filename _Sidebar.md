@@ -3,6 +3,7 @@
 ## 機能
 * [機能概要](https://github.com/terms0273/Earth-Blue/wiki/%E6%A9%9F%E8%83%BD%E6%A6%82%E8%A6%81)
 * [グラフ](https://github.com/terms0273/Earth-Blue/wiki/%E3%82%B0%E3%83%A9%E3%83%95)
+* [天気予報](https://github.com/terms0273/Earth-Blue/wiki/%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1)
 ## テスト項目表
 * [気温グラフ](https://github.com/terms0273/Earth-Blue/wiki/%E6%B0%97%E6%B8%A9%E3%82%B0%E3%83%A9%E3%83%95(%E3%83%86%E3%82%B9%E3%83%88))
 * [湿度グラフ](https://github.com/terms0273/Earth-Blue/wiki/%E6%B9%BF%E5%BA%A6%E3%82%B0%E3%83%A9%E3%83%95(%E3%83%86%E3%82%B9%E3%83%88))
